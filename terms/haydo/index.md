@@ -48,7 +48,7 @@ Google 계정 연동은 무료입니다. **로그인만으로 기기 기록이 �
 
 계정과 기기를 안전하게 관리하고 중요한 기록은 별도 보관하세요. 루팅·탈옥은 보안과 정상 동작에 영향을 줄 수 있습니다. 동기화는 백업 서비스가 아니며 한 기기의 변경·삭제가 다른 기기에도 반영될 수 있습니다.
 
-[계정 및 데이터 삭제 요청 페이지]({{ '/account-deletion/haydo/' | relative_url }}) 또는 아래 이메일로 삭제를 요청할 수 있습니다. 연동 이메일 또는 UID를 적어 보내 주세요. 계정 삭제는 Google 계정이나 Google 캘린더 사본, 기기에 별도로 저장한 이미지의 삭제를 의미하지 않습니다.
+[계정 및 데이터 삭제 요청 페이지]({{ '/account-deletion/haydo/' | relative_url }}?lang=ko) 또는 아래 이메일로 삭제를 요청할 수 있습니다. 연동 이메일 또는 UID를 적어 보내 주세요. 계정 삭제는 Google 계정이나 Google 캘린더 사본, 기기에 별도로 저장한 이미지의 삭제를 의미하지 않습니다.
 
 ## 6. 권리와 외부 서비스
 
@@ -113,7 +113,7 @@ Other people may see event and D-Day titles in notifications, widgets or on the 
 
 Protect your account and device and keep separate copies of important records. Rooting or jailbreaking can affect security and reliability. Sync is not a backup: changes and deletions can propagate across devices.
 
-Use the [account and data deletion page]({{ '/account-deletion/haydo/' | relative_url }}) or email us with your linked email address or UID. Deleting your HayDo account does not delete your Google account, Google Calendar copies or images saved separately on your device.
+Use the [account and data deletion page]({{ '/account-deletion/haydo/' | relative_url }}?lang=en) or email us with your linked email address or UID. Deleting your HayDo account does not delete your Google account, Google Calendar copies or images saved separately on your device.
 
 ## 6. Rights and external services
 
@@ -178,7 +178,7 @@ Google アカウントの連携は無料です。**ログインするだけで�
 
 アカウントと端末を安全に管理し、重要な記録は別途保管してください。端末のルート化や脱獄は安全性や動作に影響することがあります。同期はバックアップではなく、変更や削除は他の端末にも反映されることがあります。
 
-[アカウントとデータの削除窓口]({{ '/account-deletion/haydo/' | relative_url }})または下記メール宛に、連携したメールアドレスまたは UID を添えてご依頼ください。HayDo アカウントを削除しても、Google アカウント、Google カレンダーのコピー、端末に別途保存した画像は削除されません。
+[アカウントとデータの削除窓口]({{ '/account-deletion/haydo/' | relative_url }}?lang=ja)または下記メール宛に、連携したメールアドレスまたは UID を添えてご依頼ください。HayDo アカウントを削除しても、Google アカウント、Google カレンダーのコピー、端末に別途保存した画像は削除されません。
 
 ## 6. 権利と外部サービス
 

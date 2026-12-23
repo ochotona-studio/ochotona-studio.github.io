@@ -30,6 +30,12 @@ layout: default
             const sections = picker.parentElement.querySelectorAll('section[data-policy-title]');
             const titles = document.querySelectorAll('main article > h1, #breadcrumb span:last-child, #topbar-title');
 
+            sections.forEach(section => {
+              section.querySelectorAll('a.popup').forEach(link => {
+                link.dataset.gallery = section.lang;
+              });
+            });
+
             function showLanguage(language) {
               const current = Array.from(sections).find(section => section.lang === language) || sections[0];
               sections.forEach(section => { section.hidden = section !== current; });

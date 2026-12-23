@@ -37,19 +37,9 @@ layout: default
     </div>
 
     <div class="home-app-section">
-      <div class="d-flex align-items-center justify-content-between">
-        <div class="home-section-heading">
-          <span>Now Available</span>
-          <h2>배포 중인 앱</h2>
-        </div>
-        <div class="home-app-controls" hidden>
-          <button type="button" aria-label="이전 앱" aria-controls="released-apps" title="이전 앱">
-            <i class="fas fa-angle-left" aria-hidden="true"></i>
-          </button>
-          <button type="button" aria-label="다음 앱" aria-controls="released-apps" title="다음 앱">
-            <i class="fas fa-angle-right" aria-hidden="true"></i>
-          </button>
-        </div>
+      <div class="home-section-heading">
+        <span>Now Available</span>
+        <h2>배포 중인 앱</h2>
       </div>
 
       <div id="released-apps" class="home-app-grid home-app-grid--released" role="region" aria-label="배포 중인 앱" tabindex="0">
@@ -71,32 +61,6 @@ layout: default
           </a>
         {% endfor %}
       </div>
-      <script>
-        (() => {
-          const list = document.getElementById('released-apps');
-          if (list.children.length < 2) return;
-
-          const controls = document.querySelector('.home-app-controls');
-          const [previous, next] = controls.querySelectorAll('button');
-
-          function updateControls() {
-            const end = list.scrollWidth - list.clientWidth;
-            controls.hidden = end <= 1;
-            previous.disabled = list.scrollLeft <= 1;
-            next.disabled = list.scrollLeft >= end - 1;
-          }
-
-          function move(direction) {
-            const step = list.children[1].offsetLeft - list.children[0].offsetLeft;
-            list.scrollBy({ left: direction * step });
-          }
-
-          previous.addEventListener('click', () => move(-1));
-          next.addEventListener('click', () => move(1));
-          list.addEventListener('scroll', updateControls);
-          new ResizeObserver(updateControls).observe(list);
-        })();
-      </script>
     </div>
 
     {% if developing_apps.size > 0 %}

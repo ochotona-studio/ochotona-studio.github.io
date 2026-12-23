@@ -37,14 +37,31 @@
   status: "Google Play 출시"
   category: "생산성"
   account_deletion_url: "/account-deletion/haydo/"
-  deletion_subject: "HayDo account and data deletion request"
-  deletion_data:
-    - "Account link information"
-    - "To-do tasks, schedules, categories, and subtasks"
-    - "Reminder settings and user preferences"
-    - "Shared task or shared statistics data associated with the account"
   deletion_help_image: "/assets/img/apps/haydo/account_sample_mosaic.jpeg"
-  deletion_help_alt: "HayDo account linking screen showing where to find the current UID and account email"
+  deletion:
+    ko:
+      description: "할 일과 일정을 관리하고 중요한 날까지 남은 시간을 확인하는 앱입니다."
+      data:
+        - "계정 연동 정보"
+        - "할 일, 일정, 카테고리 및 하위 작업"
+        - "알림 설정 및 사용자 환경설정"
+        - "계정과 연결된 공유 작업 및 공유 통계 데이터"
+    en:
+      name: HayDo
+      description: "Manage tasks and schedules and count down to important dates."
+      data:
+        - "Account linking information"
+        - "To-do tasks, schedules, categories and subtasks"
+        - "Reminder settings and user preferences"
+        - "Shared tasks and statistics associated with the account"
+    ja:
+      name: HayDo
+      description: "タスクや予定を管理し、大切な日までの残り日数を確認できるアプリです。"
+      data:
+        - "アカウントの連携情報"
+        - "タスク、予定、カテゴリー、サブタスク"
+        - "通知設定とユーザー設定"
+        - "アカウントに紐づく共有タスクと共有統計データ"
 
 # aura:pureplay - MP3 플레이어 앱
 - title: "aura:pureplay"
@@ -65,8 +82,22 @@
   category: "사진"
   hidden: true
   account_deletion_url: "/account-deletion/pureview/"
-  deletion_subject: "aura:pureview account and data deletion request"
-  deletion_data:
-    - "Account link information, if any"
-    - "Cloud sync or shared data associated with the account, if any"
-    - "Server-side support records associated with the account, if any"
+  deletion:
+    ko:
+      description: "사진 앨범을 디지털 액자처럼 감상하는 이미지 뷰어입니다."
+      data:
+        - "계정 연동 정보가 있는 경우 해당 정보"
+        - "계정과 연결된 클라우드 동기화 또는 공유 데이터가 있는 경우 해당 데이터"
+        - "서버에 저장된 계정 관련 고객지원 기록이 있는 경우 해당 기록"
+    en:
+      description: "View your photo albums in a digital picture frame."
+      data:
+        - "Account linking information, if any"
+        - "Cloud sync or shared data associated with the account, if any"
+        - "Server-side support records associated with the account, if any"
+    ja:
+      description: "写真アルバムをデジタルフォトフレームのように楽しめる画像ビューアです。"
+      data:
+        - "アカウントの連携情報（該当する場合）"
+        - "アカウントに紐づくクラウド同期データや共有データ（該当する場合）"
+        - "サーバーに保存されたアカウント関連のサポート記録（該当する場合）"

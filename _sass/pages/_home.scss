@@ -174,29 +174,6 @@
   }
 }
 
-.home-app-controls {
-  display: flex;
-  gap: 0.5rem;
-
-  button {
-    width: 2.5rem;
-    height: 2.5rem;
-    border: 1px solid var(--btn-border-color);
-    border-radius: 50%;
-    background: var(--card-bg);
-    color: var(--heading-color);
-
-    &:enabled:hover {
-      color: var(--link-color);
-      border-color: currentcolor;
-    }
-
-    &:disabled {
-      opacity: 0.35;
-    }
-  }
-}
-
 .home-app-card {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -289,10 +266,6 @@
 
   @include bp.md {
     grid-auto-columns: max(12rem, calc((100% - 2rem) / 3));
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    scroll-behavior: smooth;
   }
 
   .home-app-card {

@@ -1,81 +1,43 @@
 {% assign support_email = site.social.email | default: "by.ochotona@gmail.com" %}
-{% assign selected_app = nil %}
-{% for app in site.data.apps %}
-  {% if app.slug == page.app_slug %}
-    {% assign selected_app = app %}
+{% assign app = site.data.apps | where: "slug", page.app_slug | first %}
+{% assign locales = "ko-KR,en,ja-JP" | split: "," %}
+{% for locale in locales %}
+{% assign code = locale | split: "-" | first %}
+{% assign text = site.data.locales[locale].account_deletion %}
+{% assign info = app.deletion[code] %}
+{% assign name = info.name | default: app.title %}
+{% capture title %}{% if app %}{{ name }} {% endif %}{{ text.title }}{% endcapture %}
+
+<section id="{{ code }}" lang="{{ code }}" data-policy-title="{{ title | escape }}">
+  {% if app %}
+    <p>{{ info.description | escape }}</p>
+    <div class="alert alert-info">{{ text.review }}</div>
+    {% if info.data %}
+      <h2>{{ text.data_title }}</h2>
+      <ul>
+        {% for item in info.data %}
+          <li>{{ item | escape }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    <h2>{{ text.details_title }}</h2>
+    <p>{{ text.details }}</p>
+    {% if app.deletion_help_image %}
+      <h2>{{ text.help_title }}</h2>
+      <p>{{ text.help }}</p>
+      <p>
+        <img src="{{ app.deletion_help_image | relative_url }}" alt="{{ text.help_alt | replace: '%app%', name | escape }}" style="max-width: 360px; width: 100%; height: auto; border-radius: 0.75rem; box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.12);">
+      </p>
+    {% endif %}
+    {% assign subject = text.subject | replace: "%app%", name | url_encode | replace: "+", "%20" %}
+    {% assign body = text.body | replace: "%app%", name | url_encode | replace: "+", "%20" | replace: "%0A", "%0D%0A" %}
+    <p>
+      <a class="btn btn-primary" href="mailto:{{ support_email }}?subject={{ subject }}&amp;body={{ body }}">{{ text.request | replace: "%app%", name | escape }}</a>
+    </p>
+  {% else %}
+    <p>{{ text.not_found }}</p>
   {% endif %}
+  <p><a href="{{ '/account-deletion/' | relative_url }}?lang={{ code }}">{{ text.back }}</a></p>
+</section>
+
 {% endfor %}
-
-{% if selected_app %}
-{% capture mail_body %}Hello Ochotona Studio,
-
-I would like to request deletion of my account and associated data for {{ selected_app.title }}.
-
-App: {{ selected_app.title }}
-Linked Google account email:
-App UID or user ID:
-Additional notes:
-
-Thank you.{% endcapture %}
-
-# {{ selected_app.title }} Account & Data Deletion
-
-{{ selected_app.description }}
-
-<div class="alert alert-info" role="alert">
-  Please review the selected app below, then submit an account and data deletion request.
-</div>
-
-{% if selected_app.deletion_data %}
-## Data Included in the Deletion Request
-
-<ul>
-  {% for item in selected_app.deletion_data %}
-  <li>{{ item }}</li>
-  {% endfor %}
-</ul>
-{% endif %}
-
-## Request Details
-
-Please include the Google account email linked to the app or the app UID/user ID shown in the app settings, if available.
-
-요청 시 앱에 연동한 Google 계정 이메일 또는 앱 설정 화면의 UID/사용자 ID를 함께 적어 주세요.
-
-{% if selected_app.deletion_help_image %}
-## Where to Find This Information
-
-You can find the current UID and linked account email in the app under **Settings > Account Linking**.
-
-앱에서 **설정 > 계정 연동** 화면을 열면 현재 UID와 계정 이메일을 확인할 수 있습니다.
-
-<p>
-  <img
-    src="{{ selected_app.deletion_help_image | relative_url }}"
-    alt="{{ selected_app.deletion_help_alt | default: 'Account information example' }}"
-    style="max-width: 360px; width: 100%; height: auto; border-radius: 0.75rem; box-shadow: 0 0.25rem 1rem rgb(0 0 0 / 12%);"
-  >
-</p>
-{% endif %}
-
-<p>
-  <a
-    class="btn btn-primary"
-    href="mailto:{{ support_email }}?subject={{ selected_app.deletion_subject | uri_escape }}&body={{ mail_body | uri_escape }}"
-  >
-    Submit deletion request for {{ selected_app.title }}
-  </a>
-</p>
-
-<p>
-  <a href="{{ '/account-deletion/' | relative_url }}">Choose a different app</a>
-</p>
-{% else %}
-# Account & Data Deletion
-
-The selected app could not be found.
-
-<p>
-  <a href="{{ '/account-deletion/' | relative_url }}">Choose an app</a>
-</p>
-{% endif %}

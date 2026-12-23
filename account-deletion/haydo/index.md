@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "HayDo Account & Data Deletion"
+title: "HayDo 계정 및 데이터 삭제"
+policy_languages: true
 permalink: /account-deletion/haydo/
 app_slug: haydo
 ---

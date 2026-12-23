@@ -61,7 +61,7 @@ Google 서비스 이용 시 정보가 거주 국가 외에서 처리될 수 있�
 
 기기 내 기록·설정·표시용 캐시·사진 사본은 해당 데이터를 삭제하거나 앱 데이터를 지우거나 앱을 제거할 때까지 남을 수 있습니다. 계정 정보와 동기화 기록은 계정 유지 중 보관할 수 있습니다. **로그아웃, 구독 만료, 앱 삭제만으로 서버 기록이 삭제되지는 않습니다.**
 
-본인이나 법정대리인은 열람·정정·삭제·처리 정지를 요청할 수 있습니다. [계정 및 데이터 삭제 안내]({{ '/account-deletion/haydo/' | relative_url }})를 확인하거나 아래 이메일로 연동한 Google 이메일 주소 또는 UID와 요청 내용을 보내 주세요. 비밀번호는 보내지 마세요.
+본인이나 법정대리인은 열람·정정·삭제·처리 정지를 요청할 수 있습니다. [계정 및 데이터 삭제 안내]({{ '/account-deletion/haydo/' | relative_url }}?lang=ko)를 확인하거나 아래 이메일로 연동한 Google 이메일 주소 또는 UID와 요청 내용을 보내 주세요. 비밀번호는 보내지 마세요.
 
 계정 삭제 요청은 본인 확인 후 계정과 연결된 동기화 기록, 공유용 요약 및 연동 정보를 삭제하는 절차입니다. 법령 준수, 결제 분쟁 처리, 보안 및 부정 사용 방지를 위해 필요한 일부 정보는 해당 목적에 필요한 기간 동안 보관할 수 있습니다. Google 계정, 내보낸 캘린더 사본, 별도 저장한 이미지와 Google Play 구독은 별도로 관리해야 합니다.
 
@@ -131,7 +131,7 @@ Google services may process information outside your country. For details on pro
 
 Local records, preferences, cached display data and photo copies may remain until you delete them, clear app data or uninstall HayDo. Account information and synced records may be retained while your account is active. **Signing out, subscription expiry or uninstalling does not erase server records.**
 
-You or your legal representative may request access, correction, deletion or restriction of processing. See the [account and data deletion instructions]({{ '/account-deletion/haydo/' | relative_url }}) or email your request with your linked Google email address or UID to the address below. Do not send passwords.
+You or your legal representative may request access, correction, deletion or restriction of processing. See the [account and data deletion instructions]({{ '/account-deletion/haydo/' | relative_url }}?lang=en) or email your request with your linked Google email address or UID to the address below. Do not send passwords.
 
 After verifying your identity, we process account deletion requests by deleting the account and its associated sync records, sharing summaries and integration data. Some information may be retained as needed for legal obligations, payment disputes, security or fraud prevention. Manage your Google account, Google Calendar copies, separately saved images and Google Play subscription separately.
 
@@ -201,7 +201,7 @@ Google のサービスでは、お住まいの国以外で情報が処理され�
 
 端末の記録、設定、表示用キャッシュ、写真のコピーは、該当データの削除、アプリデータの消去、またはアンインストールまで端末に残る場合があります。アカウント情報や同期した記録はアカウントの存続中に保管する場合があります。**ログアウト、定期購入の終了、アンインストールだけではサーバーの記録は消えません。**
 
-ご本人または法定代理人は開示・訂正・削除・利用停止を請求できます。[アカウントとデータの削除案内]({{ '/account-deletion/haydo/' | relative_url }})をご確認いただくか、連携した Google アカウントのメールアドレスまたは UID とご依頼の内容を下記のメールアドレス宛にお送りください。パスワードは送らないでください。
+ご本人または法定代理人は開示・訂正・削除・利用停止を請求できます。[アカウントとデータの削除案内]({{ '/account-deletion/haydo/' | relative_url }}?lang=ja)をご確認いただくか、連携した Google アカウントのメールアドレスまたは UID とご依頼の内容を下記のメールアドレス宛にお送りください。パスワードは送らないでください。
 
 アカウント削除の依頼を受けた場合、本人確認後、アカウントとそれに紐づく同期記録、共有用の概要、連携情報を削除します。法令の遵守、決済に関する紛争への対応、安全確保、不正防止のために一部の情報を必要な期間保管する場合があります。Google アカウント、書き出したコピー、別途保存した画像、Google Play の定期購入は個別に管理してください。
 

@@ -9,6 +9,66 @@
 ';
 
 /* append your custom style below */
+.app-scroll-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+
+  .content & {
+    margin: 2.5rem 0 1.25rem;
+
+    h2 {
+      margin: 0;
+    }
+  }
+}
+
+.app-scroll-controls:not([hidden]) {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+
+  button {
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 50%;
+    background: var(--card-bg);
+    color: var(--heading-color);
+
+    &:enabled:hover {
+      color: var(--link-color);
+      border-color: currentcolor;
+    }
+
+    &:disabled {
+      opacity: 0.35;
+    }
+  }
+}
+
+.app-screenshots,
+.home-app-grid--released {
+  @media (prefers-reduced-motion: no-preference) {
+    scroll-behavior: smooth;
+  }
+
+  @media (any-pointer: fine) {
+    user-select: none;
+  }
+
+  &.is-dragging {
+    scroll-behavior: auto;
+    scroll-snap-type: none;
+
+    &,
+    * {
+      cursor: grabbing;
+    }
+  }
+}
+
 .app-screenshots {
   display: grid;
   grid-auto-flow: column;

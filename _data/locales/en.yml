@@ -16,6 +16,35 @@ tabs:
   archives: Archives
   about: About
 
+account_deletion:
+  title: Account & Data Deletion
+  intro: Select the app for which you want to request deletion of your account and associated data.
+  local_data: If the app does not store accounts on a server, we will confirm that no account data is stored or explain how to remove local data from your device.
+  select: "Select %app%"
+  retention_title: Processing and Retention
+  retention: We delete most account data after verifying your request. We may retain some records for as long as necessary to meet legal obligations, maintain security, prevent fraud, process payments or comply with regulations.
+  contact: Contact
+  review: Review the data listed below, then send your deletion request by email.
+  data_title: Data Covered by Your Request
+  details_title: Information to Include
+  details: Include either the email address of the Google account linked to the app or the UID (user ID) shown in the app settings. Do not send your password.
+  help_title: Where to Find Your Account Information
+  help: In the app, open <strong>Settings → Account Linking</strong> to find your current UID and linked email address.
+  help_alt: "%app% account linking screen showing where to find the current UID and account email"
+  request: "Write a deletion request for %app%"
+  back: Choose a different app
+  not_found: The selected app could not be found.
+  subject: "%app% account and data deletion request"
+  body: |-
+    Hello Ochotona Studio,
+
+    I would like to request deletion of my %app% account and associated data.
+
+    Linked Google account email or UID:
+    Additional notes (optional):
+
+    Thank you.
+
 # the text displayed in the search bar & search results
 search:
   hint: search
