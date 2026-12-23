@@ -9,7 +9,7 @@ policy_languages: true
 
 **수정일: 2026년 12월 23일** · [개인정보처리방침]({{ '/privacy/haydo/' | relative_url }}?lang=ko)
 
-이 약관은 Ochotona Studio(이하 “스튜디오”)가 제공하는 헤이두(HayDo)에 적용됩니다. 앱을 이용하기 전에 약관을 읽어 주세요. 앱을 이용하면 이 약관에 동의하는 것으로 봅니다.
+이 약관은 Ochotona Studio(이하 “스튜디오”)가 제공하는 헤이두(HayDo)에 적용됩니다. 앱을 이용하기 전에 약관을 읽어 주세요. 앱을 다운로드하거나 이용하면 이 약관에 동의하는 것으로 봅니다.
 
 ## 1. 기본 기능과 계정
 
@@ -24,7 +24,9 @@ Google 계정 연동은 무료입니다. **로그인만으로 기기 기록이 �
 
 가격, 결제 주기 및 갱신 조건은 구매 시 Google Play에서 확인하세요. 결제는 Google Play가 처리하며 스튜디오는 카드 번호를 직접 받지 않습니다. 구매 복원 시 구매에 사용한 Google Play 계정과 구독에 연결한 HayDo 계정을 확인해 주세요.
 
-자동 갱신 구독은 취소 전까지 갱신됩니다. [Google Play 정기 결제](https://play.google.com/store/account/subscriptions)에서 취소하면 일반적으로 이미 결제한 기간이 끝날 때까지 이용할 수 있습니다. **로그아웃, 앱 삭제, 계정 삭제 요청은 구독 취소가 아닙니다.** 동기화 권한이 만료되면 동기화와 내보내기가 중단되지만 기존 기록이 자동으로 삭제되지는 않습니다. 환불은 관련 법령 및 [Google Play 환불 정책](https://support.google.com/googleplay/answer/2479637?hl=ko)에 따릅니다.
+자동 갱신 구독은 취소 전까지 갱신됩니다. [Google Play 정기 결제](https://play.google.com/store/account/subscriptions)에서 취소하면 일반적으로 이미 결제한 기간이 끝날 때까지 이용할 수 있습니다. **로그아웃, 앱 삭제, 계정 삭제 요청은 구독 취소가 아닙니다.** 동기화 권한이 만료되면 동기화와 내보내기가 중단되지만 기존 기록이 자동으로 삭제되지는 않습니다.
+
+환불은 [Google Play 환불 절차](https://support.google.com/googleplay/answer/2479637?hl=ko)에 따라 Google Play에 요청하세요. 관련 법령과 Google Play 환불 정책이 적용됩니다.
 
 ## 3. 두 가지 캘린더 기능
 
@@ -56,11 +58,13 @@ Google 계정 연동은 무료입니다. **로그인만으로 기기 기록이 �
 
 ## 7. 서비스 변경, 책임 및 준거법
 
-기능, 지원 운영체제, 요금은 변경될 수 있으며 서비스가 종료될 수 있습니다. 변경된 요금은 결제 전에 안내하며, 중요 변경 및 종료는 관련 법령에 따라 안내합니다. 보안과 호환성을 위해 앱을 최신 버전으로 유지해 주세요.
+기능, 지원 운영체제, 요금은 변경될 수 있으며 서비스가 종료될 수 있습니다. 변경된 요금은 결제 전에 안내하며, 법령상 사전 안내가 필요한 경우를 제외하고 사전 통지 없이 서비스가 종료될 수 있습니다. 이용자는 앱 업데이트가 제공될 때 이를 수락하는 데 동의합니다.
 
-중단 없는 서비스, 모든 기기에서의 호환성 또는 데이터 손실이 없음을 보장하지 않습니다. 기기 고장, 서버 장애, 사용자 실수 등으로 인한 손해에 대한 책임은 관련 법령에 따릅니다. 법률상 배제할 수 없는 책임과 소비자 권리는 제한되지 않습니다.
+중단 없는 서비스, 모든 기기에서의 호환성 또는 데이터 손실이 없음을 보장하지 않습니다. 법령이 허용하는 범위에서 스튜디오는 앱에만 의존하여 발생한 손해, 통신 제한으로 인한 이용 장애, 기기 고장·서버 오류·사용자 과실로 인한 데이터 손실에 책임을 지지 않습니다. 법률상 배제할 수 없는 책임과 소비자 권리는 제한되지 않습니다.
 
 이 약관에는 대한민국 법률을 적용하되, 이용자에게 적용되는 강행규정은 배제하지 않습니다. 개정 내용은 이 페이지에 게시합니다.
+
+이전 약관 시행일: 2026년 2월 12일
 
 **문의:** Ochotona Studio · [by.ochotona@gmail.com](mailto:by.ochotona@gmail.com)
 
@@ -70,7 +74,7 @@ Google 계정 연동은 무료입니다. **로그인만으로 기기 기록이 �
 
 **Updated December 23, 2026** · [Privacy Policy]({{ '/privacy/haydo/' | relative_url }}?lang=en)
 
-These terms apply to HayDo, provided by Ochotona Studio (“we”). Please read them before using the app. By using HayDo, you agree to these terms.
+These terms apply to HayDo, provided by Ochotona Studio (“we”). Please read them before using the app. By downloading or using HayDo, you agree to these terms.
 
 ## 1. Free features and accounts
 
@@ -85,7 +89,9 @@ Linking a Google account is free. **Signing in alone does not merge device recor
 
 Check the price, billing interval and renewal terms in Google Play before purchasing. Google Play handles payment; we do not receive your card number. When restoring purchases, check the Google Play account used to purchase and the HayDo account linked to the subscription.
 
-Auto-renewing subscriptions renew until canceled. If you cancel in [Google Play subscriptions](https://play.google.com/store/account/subscriptions), you generally keep access through the paid period. **Signing out, uninstalling the app or requesting account deletion does not cancel a subscription.** When sync access expires, syncing and export stop, but existing records are not automatically erased. Refunds are subject to applicable law and [Google Play’s refund policy](https://support.google.com/googleplay/answer/2479637?hl=en).
+Auto-renewing subscriptions renew until canceled. If you cancel in [Google Play subscriptions](https://play.google.com/store/account/subscriptions), you generally keep access through the paid period. **Signing out, uninstalling the app or requesting account deletion does not cancel a subscription.** When sync access expires, syncing and export stop, but existing records are not automatically erased.
+
+Submit refund requests through [Google Play](https://support.google.com/googleplay/answer/2479637?hl=en). Applicable law and Google Play’s refund policy apply.
 
 ## 3. Two calendar features
 
@@ -117,11 +123,13 @@ Depending on the features used, the applicable terms and policies of [Google](ht
 
 ## 7. Service changes, liability and governing law
 
-Features, supported operating systems and fees may change, and services may be discontinued. We disclose charges before purchase and give notice of material changes or discontinuation as required by law. Keep the app up to date for security and compatibility.
+Features, supported operating systems and fees may change, and services may be discontinued. We disclose charges before purchase. We may discontinue the service without prior notice unless the law requires notice. You agree to accept app updates when offered.
 
-We cannot guarantee uninterrupted service, compatibility with every device or protection against all data loss. Applicable law determines liability for losses arising from device failures, server outages or user error. Nothing here limits non-waivable liability or consumer rights.
+We cannot guarantee uninterrupted service, compatibility with every device or protection against all data loss. To the extent permitted by law, we are not liable for losses from relying solely on the app, service interruptions due to connectivity limits or data loss caused by device failures, server errors or user negligence. Nothing here limits non-waivable liability or consumer rights.
 
 The laws of the Republic of Korea govern these terms, subject to mandatory protections that apply to you. We post revisions on this page.
+
+Previous terms effective date: February 12, 2026
 
 **Contact:** Ochotona Studio · [by.ochotona@gmail.com](mailto:by.ochotona@gmail.com)
 
@@ -131,7 +139,7 @@ The laws of the Republic of Korea govern these terms, subject to mandatory prote
 
 **更新日：2026年12月23日** · [プライバシーポリシー]({{ '/privacy/haydo/' | relative_url }}?lang=ja)
 
-本規約は、Ochotona Studio（以下「当スタジオ」）が提供する HayDo（ヘイドゥ）に適用されます。ご利用前にお読みください。アプリを利用すると、本規約に同意したものとみなされます。
+本規約は、Ochotona Studio（以下「当スタジオ」）が提供する HayDo（ヘイドゥ）に適用されます。ご利用前にお読みください。アプリをダウンロードまたは利用すると、本規約に同意したものとみなされます。
 
 ## 1. 基本機能とアカウント
 
@@ -146,7 +154,9 @@ Google アカウントの連携は無料です。**ログインするだけで�
 
 価格、請求周期、更新条件は購入時に Google Play でご確認ください。決済は Google Play が行い、当スタジオはカード番号を直接受け取りません。購入を復元する際は、購入に使用した Google Play アカウントと定期購入に紐づく HayDo アカウントをご確認ください。
 
-自動更新の定期購入は解約するまで更新されます。[Google Play の定期購入](https://play.google.com/store/account/subscriptions)で解約すると、通常は支払い済みの期間が終了するまでご利用いただけます。**ログアウト、アプリの削除、アカウント削除のリクエストだけでは解約されません。** 同期の利用権が切れると同期と書き出しは停止しますが、既存の記録は自動的には削除されません。払い戻しには適用法令と [Google Play の払い戻しポリシー](https://support.google.com/googleplay/answer/2479637?hl=ja)が適用されます。
+自動更新の定期購入は解約するまで更新されます。[Google Play の定期購入](https://play.google.com/store/account/subscriptions)で解約すると、通常は支払い済みの期間が終了するまでご利用いただけます。**ログアウト、アプリの削除、アカウント削除のリクエストだけでは解約されません。** 同期の利用権が切れると同期と書き出しは停止しますが、既存の記録は自動的には削除されません。
+
+払い戻しは [Google Play の手続き](https://support.google.com/googleplay/answer/2479637?hl=ja)に従って Google Play に申請してください。適用法令と Google Play の払い戻しポリシーが適用されます。
 
 ## 3. 2つのカレンダー機能
 
@@ -178,11 +188,13 @@ Google アカウントの連携は無料です。**ログインするだけで�
 
 ## 7. サービスの変更、責任、準拠法
 
-機能、対応 OS、料金の変更やサービスの終了を行うことがあります。料金は購入前に明示し、重要な変更や終了については法令に従ってお知らせします。安全性と互換性のためアプリを最新の状態に保ってください。
+機能、対応 OS、料金の変更やサービスの終了を行うことがあります。料金は購入前に明示します。法令で事前の通知が必要な場合を除き、予告なくサービスを終了することがあります。利用者は、アプリの更新が提供された際にこれを受け入れることに同意するものとします。
 
-中断のない提供、すべての端末での動作、データが失われないことを保証するものではありません。端末の故障、サーバー障害、操作ミス等による損害については適用法令に従います。法令上免除できない責任や消費者の権利を制限するものではありません。
+中断のない提供、すべての端末での動作、データが失われないことを保証するものではありません。法令で認められる範囲で、アプリのみに依存したことによる損害、通信制限による利用の中断、端末の故障・サーバーエラー・利用者の過失によるデータ損失について、当スタジオは責任を負いません。法令上免除できない責任や消費者の権利を制限するものではありません。
 
 本規約の準拠法は大韓民国法とします。ただし、利用者に適用される強行規定を排除しません。改定内容はこのページに掲載します。
+
+改定前の規約の施行日：2026年2月12日
 
 **お問い合わせ：** Ochotona Studio · [by.ochotona@gmail.com](mailto:by.ochotona@gmail.com)
 
