@@ -43,18 +43,18 @@ PikaGo는 무겁고 복잡한 길찾기 앱을 열지 않아도, 내가 자주 �
 
 ## 화면 미리보기
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; align-items: start;">
-  <figure style="margin: 0;">
-    <img src="/assets/img/apps/pikago/screenshot_home.jpg" alt="PikaGo 버스와 지하철 도착 정보 화면" style="width: 100%; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
-    <figcaption style="text-align: center; margin-top: 8px;">버스·지하철 도착 정보</figcaption>
+<div class="app-screenshots" role="region" aria-label="PikaGo 스크린샷" tabindex="0">
+  <figure>
+    <img src="/assets/img/apps/pikago/screenshot_home.jpg" alt="PikaGo 버스와 지하철 도착 정보 화면" width="659" height="1280">
+    <figcaption>버스·지하철 도착 정보</figcaption>
   </figure>
-  <figure style="margin: 0;">
-    <img src="/assets/img/apps/pikago/screenshot_search.jpg" alt="PikaGo 도시 및 교통수단 선택 화면" style="width: 100%; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
-    <figcaption style="text-align: center; margin-top: 8px;">도시 및 교통수단 선택</figcaption>
+  <figure>
+    <img src="/assets/img/apps/pikago/screenshot_search.jpg" alt="PikaGo 도시 및 교통수단 선택 화면" width="669" height="1280">
+    <figcaption>도시 및 교통수단 선택</figcaption>
   </figure>
-  <figure style="margin: 0;">
-    <img src="/assets/img/apps/pikago/screenshot_widget.jpg" alt="Android 홈 화면에 배치한 PikaGo 위젯" style="width: 100%; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
-    <figcaption style="text-align: center; margin-top: 8px;">홈 화면 위젯</figcaption>
+  <figure>
+    <img src="/assets/img/apps/pikago/screenshot_widget.jpg" alt="Android 홈 화면에 배치한 PikaGo 위젯" width="628" height="1280">
+    <figcaption>홈 화면 위젯</figcaption>
   </figure>
 </div>
 

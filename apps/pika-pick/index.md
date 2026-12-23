@@ -43,14 +43,14 @@ pika pick은 주말에 어디 갈지 고민될 때, 가까운 문화생활을 �
 
 ## 화면 미리보기
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; align-items: start;">
-  <figure style="margin: 0;">
-    <img src="/assets/img/apps/pika-pick/screenshot_home.png" alt="pika pick 홈 추천 화면" style="width: 100%; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
-    <figcaption style="text-align: center; margin-top: 8px;">이번 주말 추천</figcaption>
+<div class="app-screenshots" role="region" aria-label="pika pick 스크린샷" tabindex="0">
+  <figure>
+    <img src="/assets/img/apps/pika-pick/screenshot_home.png" alt="pika pick 홈 추천 화면" width="871" height="1888">
+    <figcaption>이번 주말 추천</figcaption>
   </figure>
-  <figure style="margin: 0;">
-    <img src="/assets/img/apps/pika-pick/screenshot_places.png" alt="pika pick 문화공간 목록 화면" style="width: 100%; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
-    <figcaption style="text-align: center; margin-top: 8px;">주변 문화공간</figcaption>
+  <figure>
+    <img src="/assets/img/apps/pika-pick/screenshot_places.png" alt="pika pick 문화공간 목록 화면" width="881" height="1907">
+    <figcaption>주변 문화공간</figcaption>
   </figure>
 </div>
 

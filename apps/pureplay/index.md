@@ -30,10 +30,10 @@ aura:pureplay는 이름 그대로 '순수한 재생(Pure Play)'에 집중한 오
 
 ## 📱 스크린샷
 
-<div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
-  <img src="/assets/img/apps/pureplay/screenshot_light.png" alt="라이트 모드" style="width: 200px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
-  <img src="/assets/img/apps/pureplay/screenshot_dark.png" alt="다크 모드" style="width: 200px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
-  <img src="/assets/img/apps/pureplay/screenshot_player.png" alt="플레이어 화면" style="width: 200px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+<div class="app-screenshots" role="region" aria-label="aura:pureplay 스크린샷" tabindex="0">
+  <img src="/assets/img/apps/pureplay/screenshot_light.png" alt="라이트 모드" width="362" height="879">
+  <img src="/assets/img/apps/pureplay/screenshot_dark.png" alt="다크 모드" width="362" height="879">
+  <img src="/assets/img/apps/pureplay/screenshot_player.png" alt="플레이어 화면" width="362" height="879">
 </div>
 
 ---

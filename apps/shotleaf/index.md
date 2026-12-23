@@ -11,16 +11,28 @@ ShotLeaf는 사진에 템플릿과 촬영정보를 더해 새로운 이미지로
 
 **Google Play 출시 · Android**
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px; align-items: start;">
-  <figure style="margin: 0; min-width: 0;">
-    <img src="{{ '/assets/img/apps/shotleaf/screenshot_editor.jpeg' | relative_url }}" alt="사진 아래에 카메라와 노출 정보를 배치한 ShotLeaf 프레임 편집 화면" width="1080" height="2236" style="width: 100%; height: auto; border-radius: 8px;">
-    <figcaption style="text-align: center; margin-top: 8px;">사진과 촬영정보를 한 장에</figcaption>
+## 템플릿 둘러보기
+
+<div class="app-screenshots" role="region" aria-label="ShotLeaf 스크린샷" tabindex="0">
+  <figure>
+    <img src="{{ '/assets/img/apps/shotleaf/screenshot_editor.jpeg' | relative_url }}" alt="사진 아래에 카메라와 노출 정보를 배치한 ShotLeaf 프레임 편집 화면" width="1080" height="2236">
+    <figcaption>사진과 촬영정보를 한 장에</figcaption>
   </figure>
-  <figure style="margin: 0; min-width: 0;">
-    <img src="{{ '/assets/img/apps/shotleaf/screenshot_recipe.jpeg' | relative_url }}" alt="숲 사진 옆에 필름 시뮬레이션과 카메라 설정을 표시한 ShotLeaf 촬영정보 템플릿" width="1080" height="2236" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;">
-    <figcaption style="text-align: center; margin-top: 8px;">사진의 분위기와 촬영 설정까지</figcaption>
+  <figure>
+    <img src="{{ '/assets/img/apps/shotleaf/screenshot_recipe.jpeg' | relative_url }}" alt="숲 사진 옆에 필름 시뮬레이션과 카메라 설정을 표시한 ShotLeaf 촬영정보 템플릿" width="1080" height="2236">
+    <figcaption>사진의 분위기와 촬영 설정까지</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/apps/shotleaf/screenshot_frames.jpeg' | relative_url }}" alt="클래식, 컬러풀, 카메라 프레임을 고르는 화면. 앱 이름 변경 전 ShotLog 표기가 포함되어 있습니다." width="1080" height="2242">
+    <figcaption>한 장의 사진을 위한 프레임</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/apps/shotleaf/screenshot_collage.jpeg' | relative_url }}" alt="카메라, 매거진, 컬러풀 콜라주 템플릿을 고르는 ShotLeaf 화면" width="1080" height="2240">
+    <figcaption>여러 순간을 모으는 콜라주</figcaption>
   </figure>
 </div>
+
+일부 스크린샷에는 변경 전 앱 이름인 ShotLog가 표시되어 있습니다.
 
 ## 한 장의 사진도, 여러 장의 이야기도
 
@@ -39,21 +51,6 @@ ShotLeaf는 사진에 템플릿과 촬영정보를 더해 새로운 이미지로
 ### 내 취향으로 마무리
 
 사진의 구도와 여백을 조절하고, 글꼴과 워터마크, 그레인 효과로 원하는 느낌을 더해 보세요. 완성된 이미지는 JPG 또는 PNG로 갤러리에 저장하며 원본 사진은 그대로 유지됩니다.
-
-## 템플릿 둘러보기
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px; align-items: start;">
-  <figure style="margin: 0; min-width: 0;">
-    <img src="{{ '/assets/img/apps/shotleaf/screenshot_frames.jpeg' | relative_url }}" alt="클래식, 컬러풀, 카메라 프레임을 고르는 화면. 앱 이름 변경 전 ShotLog 표기가 포함되어 있습니다." width="1080" height="2242" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;">
-    <figcaption style="text-align: center; margin-top: 8px;">한 장의 사진을 위한 프레임</figcaption>
-  </figure>
-  <figure style="margin: 0; min-width: 0;">
-    <img src="{{ '/assets/img/apps/shotleaf/screenshot_collage.jpeg' | relative_url }}" alt="카메라, 매거진, 컬러풀 콜라주 템플릿을 고르는 ShotLeaf 화면" width="1080" height="2240" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;">
-    <figcaption style="text-align: center; margin-top: 8px;">여러 순간을 모으는 콜라주</figcaption>
-  </figure>
-</div>
-
-일부 스크린샷에는 변경 전 앱 이름인 ShotLog가 표시되어 있습니다.
 
 ## 다운로드
 

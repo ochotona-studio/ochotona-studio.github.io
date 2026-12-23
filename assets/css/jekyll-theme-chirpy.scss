@@ -9,3 +9,33 @@
 ';
 
 /* append your custom style below */
+.app-screenshots {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(82%, 290px);
+  align-items: start;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-snap-type: x proximity;
+
+  > * {
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+
+  .img-link,
+  img {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  figcaption {
+    margin-top: 8px;
+    text-align: center;
+  }
+}

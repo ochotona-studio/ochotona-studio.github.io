@@ -20,9 +20,10 @@ layout: default
         <span class="home-eyebrow">ochotona-studio</span>
         <h1>단순하지만 오래 쓰고 싶은 앱을 만듭니다.</h1>
         <p>
-          복잡함보다는 단순함을, 기능보다는 경험을 먼저 생각합니다.
-          사용자가 정말 필요로 하는 핵심 기능에 집중해 작고 실용적인 앱을 만들고 있습니다.
+          처음 써도 쉽고, 매일 써도 편하게.<br>
+          기능 하나에도 사용자의 경험을 담습니다.
         </p>
+        <p class="mt-4">사용자에게 꼭 필요한 핵심 기능에 집중해 실용적인 앱을 만듭니다.</p>
         <div class="home-hero__actions">
           <a href="{{ '/about/' | relative_url }}" class="home-link">스튜디오 소개</a>
           <a href="{{ '/apps/' | relative_url }}" class="home-link">전체 앱 보기</a>
@@ -36,28 +37,66 @@ layout: default
     </div>
 
     <div class="home-app-section">
-      <div class="home-section-heading">
-        <span>Now Available</span>
-        <h2>배포 중인 앱</h2>
+      <div class="d-flex align-items-center justify-content-between">
+        <div class="home-section-heading">
+          <span>Now Available</span>
+          <h2>배포 중인 앱</h2>
+        </div>
+        <div class="home-app-controls" hidden>
+          <button type="button" aria-label="이전 앱" aria-controls="released-apps" title="이전 앱">
+            <i class="fas fa-angle-left" aria-hidden="true"></i>
+          </button>
+          <button type="button" aria-label="다음 앱" aria-controls="released-apps" title="다음 앱">
+            <i class="fas fa-angle-right" aria-hidden="true"></i>
+          </button>
+        </div>
       </div>
 
-      <div class="home-app-grid home-app-grid--released">
+      <div id="released-apps" class="home-app-grid home-app-grid--released" role="region" aria-label="배포 중인 앱" tabindex="0">
         {% for app in released_apps %}
           <a href="{{ app.url | relative_url }}" class="home-app-card card">
-            <div class="home-app-card__copy">
-              <span class="home-app-status home-app-status--released">{{ app.status }}</span>
-              <h3>{{ app.title }}</h3>
-              <p>{{ app.description }}</p>
-              <span class="home-app-category">
-                <i class="far fa-folder-open fa-fw me-1"></i>{{ app.category }}
-              </span>
-            </div>
             {% if app.image %}
               <img src="{{ app.image | relative_url }}" alt="{{ app.title }} 스크린샷">
             {% endif %}
+            <div class="home-app-card__copy">
+              <h3>{{ app.title }}</h3>
+              <p>{{ app.description }}</p>
+              <div class="d-flex align-items-center flex-wrap gap-2 mt-auto">
+                <span class="home-app-status home-app-status--released">{{ app.status }}</span>
+                <span class="home-app-category">
+                  <i class="far fa-folder-open fa-fw me-1" aria-hidden="true"></i>{{ app.category }}
+                </span>
+              </div>
+            </div>
           </a>
         {% endfor %}
       </div>
+      <script>
+        (() => {
+          const list = document.getElementById('released-apps');
+          if (list.children.length < 2) return;
+
+          const controls = document.querySelector('.home-app-controls');
+          const [previous, next] = controls.querySelectorAll('button');
+
+          function updateControls() {
+            const end = list.scrollWidth - list.clientWidth;
+            controls.hidden = end <= 1;
+            previous.disabled = list.scrollLeft <= 1;
+            next.disabled = list.scrollLeft >= end - 1;
+          }
+
+          function move(direction) {
+            const step = list.children[1].offsetLeft - list.children[0].offsetLeft;
+            list.scrollBy({ left: direction * step });
+          }
+
+          previous.addEventListener('click', () => move(-1));
+          next.addEventListener('click', () => move(1));
+          list.addEventListener('scroll', updateControls);
+          new ResizeObserver(updateControls).observe(list);
+        })();
+      </script>
     </div>
 
     {% if developing_apps.size > 0 %}

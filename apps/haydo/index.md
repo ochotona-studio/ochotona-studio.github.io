@@ -23,11 +23,11 @@ HayDo(헤이두)는 단순한 할 일 관리 앱 그 이상입니다. 귀여운 
 
 ## 📱 스크린샷
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px; align-items: start; max-width: 600px; margin-inline: auto;">
-  <img src="/assets/img/apps/haydo/screenshot_daily.jpg" alt="헤이두 일력에서 확인하는 하루 할 일 목록" width="617" height="1280" style="width: 100%; height: auto; border-radius: 8px;">
-  <img src="/assets/img/apps/haydo/screenshot_weekly.jpg" alt="헤이두 주력에서 보는 한 주의 일정과 선택한 날짜의 할 일" width="617" height="1280" style="width: 100%; height: auto; border-radius: 8px;">
-  <img src="/assets/img/apps/haydo/screenshot_monthly.jpg" alt="헤이두 달력에 색상별로 표시된 월간 일정" width="617" height="1280" style="width: 100%; height: auto; border-radius: 8px;">
-  <img src="/assets/img/apps/haydo/screenshot_widget.jpg" alt="홈 화면에 배치한 헤이두 디데이, 주간 일정, 월간 달력 위젯" width="624" height="1280" style="width: 100%; height: auto; border-radius: 8px;">
+<div class="app-screenshots" role="region" aria-label="헤이두 스크린샷" tabindex="0">
+  <img src="/assets/img/apps/haydo/screenshot_monthly.jpg" alt="헤이두 달력에 색상별로 표시된 월간 일정" width="617" height="1280">
+  <img src="/assets/img/apps/haydo/screenshot_weekly.jpg" alt="헤이두 주력에서 보는 한 주의 일정과 선택한 날짜의 할 일" width="617" height="1280">
+  <img src="/assets/img/apps/haydo/screenshot_daily.jpg" alt="헤이두 일력에서 확인하는 하루 할 일 목록" width="617" height="1280">
+  <img src="/assets/img/apps/haydo/screenshot_widget.jpg" alt="홈 화면에 배치한 헤이두 디데이, 주간 일정, 월간 달력 위젯" width="624" height="1280">
 </div>
 
 ---
