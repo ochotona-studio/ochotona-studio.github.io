@@ -9,7 +9,7 @@ show_title: true
 
 ShotLeaf는 사진에 템플릿과 촬영정보를 더해 새로운 이미지로 완성하는 사진 편집 앱입니다. 한 장은 분위기 있는 프레임으로, 여러 장은 여행과 일상의 순간을 담은 콜라주로 꾸며 보세요.
 
-**개발중 · Android**
+**Google Play 출시 · Android**
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px; align-items: start;">
   <figure style="margin: 0; min-width: 0;">
@@ -53,11 +53,11 @@ ShotLeaf는 사진에 템플릿과 촬영정보를 더해 새로운 이미지로
   </figure>
 </div>
 
-개발 중인 화면입니다. 일부 스크린샷에는 변경 전 앱 이름인 ShotLog가 표시되어 있습니다.
+일부 스크린샷에는 변경 전 앱 이름인 ShotLog가 표시되어 있습니다.
 
-## 출시 안내
+## 다운로드
 
-현재 Android 앱을 개발 중입니다. 출시 후 이 페이지에서 다운로드 링크를 안내합니다.
+<a href="https://play.google.com/store/apps/details?id=com.ochotona.shotleaf" class="btn btn-primary" target="_blank" rel="noopener">Google Play에서 다운로드</a>
 
 ## 정책 및 문의
 

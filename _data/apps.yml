@@ -7,7 +7,7 @@
   description: "사진에 프레임과 촬영정보를 더하고, 여러 장의 사진을 콜라주로 완성하는 사진 편집 앱."
   url: "/apps/shotleaf/"
   image: "/assets/img/apps/shotleaf/screenshot_editor.jpeg"
-  status: "개발중"
+  status: "Google Play 출시"
   category: "사진"
 
 # PikaGo - 버스·지하철 도착정보 앱

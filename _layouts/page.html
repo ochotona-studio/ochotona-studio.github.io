@@ -12,7 +12,52 @@ layout: default
       {{ title }}
     </h1>
     <div class="content">
+      {% if page.policy_languages %}
+        <div id="policy-languages" role="group" aria-label="문서 언어 / Language / 言語" hidden>
+          <div class="d-flex flex-wrap mb-3" style="gap: 0.5rem">
+            <button class="btn btn-outline-primary py-2" type="button" lang="ko" aria-controls="ko">한국어</button>
+            <button class="btn btn-outline-primary py-2" type="button" lang="en" aria-controls="en">English</button>
+            <button class="btn btn-outline-primary py-2" type="button" lang="ja" aria-controls="ja">日本語</button>
+          </div>
+        </div>
+      {% endif %}
       {{ content }}
+      {% if page.policy_languages %}
+        <script>
+          (() => {
+            const picker = document.getElementById('policy-languages');
+            const buttons = picker.querySelectorAll('button');
+            const sections = picker.parentElement.querySelectorAll('section[data-policy-title]');
+            const titles = document.querySelectorAll('main article > h1, #breadcrumb span:last-child, #topbar-title');
+
+            function showLanguage(language) {
+              const current = Array.from(sections).find(section => section.lang === language) || sections[0];
+              sections.forEach(section => { section.hidden = section !== current; });
+              buttons.forEach(button => {
+                const selected = button.lang === current.lang;
+                button.classList.toggle('active', selected);
+                button.setAttribute('aria-pressed', String(selected));
+              });
+              titles.forEach(title => {
+                title.lang = current.lang;
+                title.textContent = current.dataset.policyTitle;
+              });
+              document.title = current.dataset.policyTitle + ' | ' + {{ site.title | jsonify }};
+            }
+
+            const url = new URL(location.href);
+            showLanguage(url.searchParams.get('lang'));
+            picker.hidden = false;
+            buttons.forEach(button => button.addEventListener('click', () => {
+              const next = new URL(location.href);
+              next.searchParams.set('lang', button.lang);
+              next.hash = '';
+              showLanguage(button.lang);
+              history.replaceState(history.state, '', next);
+            }));
+          })();
+        </script>
+      {% endif %}
     </div>
   {% else %}
     {{ content }}

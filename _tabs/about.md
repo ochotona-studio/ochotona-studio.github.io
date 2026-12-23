@@ -29,6 +29,7 @@ order: 3
 |----|------|------|
 | [aura:pureplay](/apps/pureplay/) | Google Play 출시 | 순수한 음악 재생에 집중하는 MP3 플레이어 |
 | [HayDo (헤이두)](/apps/haydo/) | Google Play 출시 | 귀여운 북방우는토끼와 함께 목표를 관리하는 TO-DO 앱 |
+| [ShotLeaf](/apps/shotleaf/) | Google Play 출시 | 사진에 프레임과 촬영정보를 더하고 콜라주를 만드는 사진 편집 앱 |
 
 ---
 

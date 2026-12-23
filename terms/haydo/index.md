@@ -1,133 +1,189 @@
 ---
 layout: page
-title: Terms & Conditions - HayDo
+title: HayDo 이용약관
 permalink: /terms/haydo/
+policy_languages: true
 ---
 
-## Terms & Conditions
+<section id="ko" lang="ko" data-policy-title="HayDo 이용약관" markdown="1">
 
-These terms and conditions apply to the **HayDo (헤이두)** app (hereby referred to as "Application") for mobile devices that was created by **Ochotona Studio** (hereby referred to as "Service Provider") as a Freemium service.
+**수정일: 2026년 12월 23일** · [개인정보처리방침]({{ '/privacy/haydo/' | relative_url }}?lang=ko)
 
-Upon downloading or utilizing the Application, you are automatically agreeing to the following terms. It is strongly advised that you thoroughly read and understand these terms prior to using the Application.
+이 약관은 Ochotona Studio(이하 “스튜디오”)가 제공하는 헤이두(HayDo)에 적용됩니다. 앱을 이용하기 전에 약관을 읽어 주세요. 앱을 이용하면 이 약관에 동의하는 것으로 봅니다.
 
-### In-App Purchases
+## 1. 기본 기능과 계정
 
-The Application offers basic features at no cost, but certain premium features (such as ad removal and cloud synchronization) may require a one-time purchase or subscription fee ("In-App Purchases").
+로그인 없이 일정, TO-DO, D-Day를 기기에 저장하고 관리할 수 있습니다. 일정에는 종일·여러 날 일정, 반복 및 개별 회차 변경, 마감일, 복수 알림을 설정할 수 있습니다. D-Day는 매년 반복하거나 사전 알림을 설정하고 TO-DO와 연결할 수 있습니다.
 
-All In-App Purchases are processed through the Google Play Store. The Service Provider does not directly process payments or have access to your credit card information.
+Google 계정 연동은 무료입니다. **로그인만으로 기기 기록이 계정에 합쳐지거나 다른 기기에 동기화되지는 않습니다.** ‘기기 기록 가져오기’는 선택한 계정에 없는 일정·카테고리·TO-DO를 복사합니다. 기기 원본은 남으며 동기화가 활성화된 경우 복사본도 서버로 전송됩니다. 가져오기 전에 계정을 확인해 주세요.
 
-Any refund requests must be directed to the Google Play Store and are subject to Google's refund policies. The Service Provider cannot process refunds directly.
+## 2. 구매와 구독
 
-### Intellectual Property
+- **광고 제거**는 앱 내 배너 광고를 없애는 일회성 구매입니다. 기기 간 동기화와 Google 캘린더 내보내기는 포함되지 않습니다.
+- **HayDo 동기화**는 광고 제거, 기기 간 동기화, Android에서 Google 캘린더로 내보내기를 포함하는 월간 구독입니다. 동기화 권한은 연동한 계정에 연결됩니다. 프로모션 혜택과 기간은 해당 안내를 따릅니다.
 
-Unauthorized copying, modification of the Application, any part of the Application, or our trademarks is strictly prohibited. Any attempts to extract the source code of the Application, translate the Application into other languages, or create derivative versions are not permitted. All trademarks, copyrights, database rights, and other intellectual property rights related to the Application remain the property of the Service Provider.
+가격, 결제 주기 및 갱신 조건은 구매 시 Google Play에서 확인하세요. 결제는 Google Play가 처리하며 스튜디오는 카드 번호를 직접 받지 않습니다. 구매 복원 시 구매에 사용한 Google Play 계정과 구독에 연결한 HayDo 계정을 확인해 주세요.
 
-### Service Changes
+자동 갱신 구독은 취소 전까지 갱신됩니다. [Google Play 정기 결제](https://play.google.com/store/account/subscriptions)에서 취소하면 일반적으로 이미 결제한 기간이 끝날 때까지 이용할 수 있습니다. **로그아웃, 앱 삭제, 계정 삭제 요청은 구독 취소가 아닙니다.** 동기화 권한이 만료되면 동기화와 내보내기가 중단되지만 기존 기록이 자동으로 삭제되지는 않습니다. 환불은 관련 법령 및 [Google Play 환불 정책](https://support.google.com/googleplay/answer/2479637?hl=ko)에 따릅니다.
 
-The Service Provider is dedicated to ensuring that the Application is as beneficial and efficient as possible. As such, they reserve the right to modify the Application or charge for their services at any time and for any reason. The Service Provider assures you that any charges for the Application or its services will be clearly communicated to you.
+## 3. 두 가지 캘린더 기능
 
-### Data Security and User Responsibility
+**기기 캘린더 읽기**는 무료입니다. Android에서 읽기 권한을 허용하면 선택한 캘린더 일정을 앱, 위젯 및 잠금화면에 표시할 수 있습니다. 이 권한으로 기기 일정을 쓰거나 수정·삭제하지 않습니다.
 
-The Application stores and processes personal data that you have provided to the Service Provider in order to provide the Service. It is your responsibility to maintain the security of your phone and access to the Application. The Service Provider strongly advise against jailbreaking or rooting your phone, which involves removing software restrictions and limitations imposed by the official operating system of your device. Such actions could expose your phone to malware, viruses, malicious programs, compromise your phone's security features, and may result in the Application not functioning correctly or at all.
+**Google 캘린더 내보내기**는 Google 계정 연동, 유효한 동기화 권한과 별도의 Google 승인이 필요합니다. HayDo에서 동기화한 일정을 Google의 ‘HayDo’ 전용 캘린더에 사본으로 만듭니다. 기본 대상은 미완료 일반·반복 일정이며, 완료 일정과 D-Day는 선택할 수 있습니다.
 
-### Limitation of Liability
+- 일정은 **HayDo에서 수정·삭제**하세요. Google에서 사본을 바꿔도 HayDo 원본에 반영되지 않으며 변경하거나 삭제한 사본은 다음 동기화 때 복원될 수 있습니다.
+- 내보내기 항목 선택은 연결된 모든 기기에 적용됩니다. 항목을 끄면 다음 동기화가 성공할 때 해당 Google 사본만 삭제됩니다.
+- ‘이 기기 연결 해제’는 이 기기의 갱신만 중지합니다. 다른 연결 기기는 계속 갱신할 수 있습니다. 이미 내보낸 사본까지 없애려면 모든 기기의 연결을 해제한 뒤 Google 캘린더에서 해당 사본을 삭제하세요.
 
-The Service Provider strives to ensure the Application is updated and accurate. However, the Service Provider accepts no liability for any loss, direct or indirect, that you experience as a result of relying entirely on the functionality of the application.
+## 4. 알림, 위젯 및 잠금화면
 
-**Data Loss:** While we strive to protect your data, the Service Provider is not responsible for the loss of any data (including to-do lists or settings) entered into the Application due to device failure, server errors, or user negligence.
+기능에 따라 알림·정확한 알람 등의 권한이 필요합니다. Android에서는 앱을 닫은 뒤에도 동기화, 알림 예약 및 위젯·잠금화면 갱신을 시도합니다. 권한, 네트워크, 절전 모드, 기기나 런처 제한에 따라 지연되거나 실행되지 않을 수 있습니다. 중요한 일정은 별도로 확인하세요.
 
-### Third-Party Services
+알림·위젯·잠금화면에는 일정이나 D-Day 제목 등이 다른 사람에게 보일 수 있습니다. 잠금화면 배경은 기존 배경을 교체하는 이미지입니다. 해제해도 이전 배경이 자동 복원되지는 않습니다. 직접 저장한 이미지는 별도로 관리해 주세요.
 
-Please note that the Application utilizes third-party services that have their own Terms and Conditions. Below are the links to the Terms and Conditions of the third-party service providers used by the Application:
+## 5. 데이터 관리와 계정 삭제
 
-* [Google Play Services](https://policies.google.com/terms)
-* [AdMob](https://developers.google.com/admob/terms)
-* [Google Analytics for Firebase](https://firebase.google.com/terms/analytics)
-* [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
+계정과 기기를 안전하게 관리하고 중요한 기록은 별도 보관하세요. 루팅·탈옥은 보안과 정상 동작에 영향을 줄 수 있습니다. 동기화는 백업 서비스가 아니며 한 기기의 변경·삭제가 다른 기기에도 반영될 수 있습니다.
 
-### Connectivity and Charges
+[계정 및 데이터 삭제 요청 페이지]({{ '/account-deletion/haydo/' | relative_url }}) 또는 아래 이메일로 삭제를 요청할 수 있습니다. 연동 이메일 또는 UID를 적어 보내 주세요. 계정 삭제는 Google 계정이나 Google 캘린더 사본, 기기에 별도로 저장한 이미지의 삭제를 의미하지 않습니다.
 
-The Service Provider cannot be held responsible if the Application does not function at full capacity due to lack of access to Wi-Fi or if you have exhausted your data allowance. If you are using the application outside of a Wi-Fi area, please be aware that your mobile network provider's agreement terms still apply. Consequently, you may incur charges from your mobile provider for data usage during the connection to the application, or other third-party charges.
+## 6. 권리와 외부 서비스
 
-### Updates and Termination
+사용자가 입력한 내용에 대한 권리는 사용자 또는 원래 권리자에게 있습니다. 앱과 상표 등은 스튜디오 또는 해당 권리자의 자산입니다. 법령이 허용하는 경우를 제외하고 앱의 무단 복제·변경, 소스 코드 추출, 번역 및 2차 저작물 제작을 금지합니다.
 
-The Service Provider may wish to update the application at some point. The Service Provider does not guarantee that it will always update the application so that it is relevant to you and/or compatible with the particular operating system version installed on your device. However, you agree to always accept updates to the application when offered to you. The Service Provider may also wish to cease providing the application and may terminate its use at any time without providing termination notice to you.
+이용 기능에 따라 [Google](https://policies.google.com/terms?hl=ko), [Google Play](https://play.google.com/intl/ko_kr/about/play-terms/), [Firebase](https://firebase.google.com/terms) 및 [AdMob](https://developers.google.com/admob/terms)의 해당 약관과 정책이 적용될 수 있습니다. 데이터 통신 비용은 이용자의 통신 요금제에 따릅니다.
 
-### Governing Law
+## 7. 서비스 변경, 책임 및 준거법
 
-These Terms and Conditions shall be governed by and construed in accordance with the laws of the Republic of Korea.
+기능, 지원 운영체제, 요금은 변경될 수 있으며 서비스가 종료될 수 있습니다. 변경된 요금은 결제 전에 안내하며, 중요 변경 및 종료는 관련 법령에 따라 안내합니다. 보안과 호환성을 위해 앱을 최신 버전으로 유지해 주세요.
 
-### Changes to These Terms and Conditions
+중단 없는 서비스, 모든 기기에서의 호환성 또는 데이터 손실이 없음을 보장하지 않습니다. 기기 고장, 서버 장애, 사용자 실수 등으로 인한 손해에 대한 책임은 관련 법령에 따릅니다. 법률상 배제할 수 없는 책임과 소비자 권리는 제한되지 않습니다.
 
-The Service Provider may periodically update their Terms and Conditions. Therefore, you are advised to review this page regularly for any changes. The Service Provider will notify you of any changes by posting the new Terms and Conditions on this page.
+이 약관에는 대한민국 법률을 적용하되, 이용자에게 적용되는 강행규정은 배제하지 않습니다. 개정 내용은 이 페이지에 게시합니다.
 
-These terms and conditions are effective as of **2026-02-12**
+**문의:** Ochotona Studio · [by.ochotona@gmail.com](mailto:by.ochotona@gmail.com)
 
-### Contact Us
+</section>
 
-If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider at **by.ochotona@gmail.com**.
+<section id="en" lang="en" data-policy-title="HayDo Terms &amp; Conditions" markdown="1">
 
----
+**Updated December 23, 2026** · [Privacy Policy]({{ '/privacy/haydo/' | relative_url }}?lang=en)
 
-## 이용약관 (Terms & Conditions)
+These terms apply to HayDo, provided by Ochotona Studio (“we”). Please read them before using the app. By using HayDo, you agree to these terms.
 
-본 이용약관은 **Ochotona Studio**(이하 "서비스 제공자")가 개발한 모바일 기기용 **HayDo (헤이두)** 앱(이하 "애플리케이션")에 적용됩니다. 본 서비스는 부분 유료화(Freemium) 서비스로 제공됩니다.
+## 1. Free features and accounts
 
-애플리케이션을 다운로드하거나 사용함으로써 귀하는 다음 약관에 자동으로 동의하게 됩니다. 애플리케이션을 사용하기 전에 본 약관을 주의 깊게 읽고 이해하는 것을 강력히 권장합니다.
+You can manage schedules, TO-DOs and D-Days locally without signing in. Schedules support all-day and multi-day events, recurring events with exceptions, deadlines and multiple reminders. D-Days can repeat annually, provide advance reminders and link to TO-DOs.
 
-### 인앱 결제 (In-App Purchases)
+Linking a Google account is free. **Signing in alone does not merge device records into your account or sync them across devices.** Importing device records copies only schedules, categories and TO-DOs missing from the selected account. The originals remain on the device. If sync is active, the copies are uploaded. Check the account before importing.
 
-애플리케이션은 기본 기능을 무료로 제공하지만, 광고 제거 및 클라우드 동기화와 같은 특정 프리미엄 기능은 일회성 구매 또는 구독료("인앱 결제")가 필요할 수 있습니다.
+## 2. Purchases and subscriptions
 
-모든 인앱 결제는 Google Play Store를 통해 처리됩니다. 서비스 제공자는 결제를 직접 처리하거나 귀하의 신용카드 정보에 접근하지 않습니다.
+- **Remove Ads** is a one-time purchase that removes banner ads. It does not include cross-device sync or Google Calendar export.
+- **HayDo Sync** is a monthly subscription that includes ad removal, cross-device sync and Google Calendar export on Android. Sync access is tied to your linked account. Promotional benefits and duration depend on the offer.
 
-환불 요청은 Google Play Store로 직접 문의해야 하며, Google의 환불 정책을 따릅니다. 서비스 제공자는 직접 환불을 처리할 수 없습니다.
+Check the price, billing interval and renewal terms in Google Play before purchasing. Google Play handles payment; we do not receive your card number. When restoring purchases, check the Google Play account used to purchase and the HayDo account linked to the subscription.
 
-### 지적 재산권
+Auto-renewing subscriptions renew until canceled. If you cancel in [Google Play subscriptions](https://play.google.com/store/account/subscriptions), you generally keep access through the paid period. **Signing out, uninstalling the app or requesting account deletion does not cancel a subscription.** When sync access expires, syncing and export stop, but existing records are not automatically erased. Refunds are subject to applicable law and [Google Play’s refund policy](https://support.google.com/googleplay/answer/2479637?hl=en).
 
-애플리케이션, 애플리케이션의 일부 또는 상표의 무단 복제 및 수정은 엄격히 금지됩니다. 애플리케이션의 소스 코드를 추출하거나, 다른 언어로 번역하거나, 파생 버전을 만들려는 시도는 허용되지 않습니다. 애플리케이션과 관련된 모든 상표, 저작권, 데이터베이스 권리 및 기타 지적 재산권은 서비스 제공자의 소유입니다.
+## 3. Two calendar features
 
-### 서비스 변경
+**Reading device calendars** is free. With Android calendar read permission, HayDo can display events from selected calendars in the app, widgets and lock screen. It cannot use this permission to create, edit or delete events.
 
-서비스 제공자는 애플리케이션이 가능한 한 유익하고 효율적이 되도록 최선을 다하고 있습니다. 따라서 언제든지 어떤 이유로든 애플리케이션을 수정하거나 서비스 요금을 청구할 권리가 있습니다. 서비스 제공자는 애플리케이션 또는 서비스에 대한 요금이 발생할 경우 귀하에게 명확하게 알릴 것입니다.
+**Google Calendar export** requires a linked Google account, active sync access and separate Google authorization. It copies synced HayDo events to a dedicated “HayDo” calendar in Google Calendar. Incomplete regular and recurring events are included by default. Completed events and D-Days are optional.
 
-### 데이터 보안 및 사용자 책임
+- **Edit or delete events in HayDo.** Changes made in Google Calendar do not change the originals. The next sync may restore edited or deleted copies.
+- Export filters apply to all connected devices. Turning a category of exports off removes its Google copies, not the originals, on the next successful sync.
+- “Disconnect this device” only stops updates from that device. Other connected devices can continue updating. To remove existing copies, disconnect all devices and delete the copies in Google Calendar.
 
-애플리케이션은 서비스를 제공하기 위해 귀하가 서비스 제공자에게 제공한 개인 데이터를 저장하고 처리합니다. 휴대폰과 애플리케이션에 대한 접근 보안을 유지하는 것은 귀하의 책임입니다. 서비스 제공자는 공식 운영 체제에서 부과한 소프트웨어 제한을 제거하는 루팅(Rooting)이나 탈옥(Jailbreaking)을 하지 않을 것을 강력히 권장합니다. 이러한 행위는 휴대폰을 맬웨어, 바이러스, 악성 프로그램에 노출시키고 보안 기능을 손상시킬 수 있으며, 애플리케이션이 올바르게 작동하지 않거나 전혀 작동하지 않을 수 있습니다.
+## 4. Reminders, widgets and the lock screen
 
-### 책임의 제한 (Limitation of Liability)
+Some features require permissions such as notifications or exact alarms. On Android, HayDo can attempt to sync, schedule reminders and refresh widgets or wallpaper even when the app is closed. Permissions, connectivity, power saving and device or launcher restrictions may delay or prevent these actions. Verify important dates separately.
 
-서비스 제공자는 애플리케이션이 항상 업데이트되고 정확하도록 노력하지만, 애플리케이션의 기능에 전적으로 의존하여 발생하는 직접적 또는 간접적인 손실에 대해 책임을 지지 않습니다.
+Other people may see event and D-Day titles in notifications, widgets or on the lock screen. Applying a lock screen image replaces the previous wallpaper. Removing it does not automatically restore the previous image. Manage images you saved separately.
 
-**데이터 손실:** 서비스 제공자는 데이터 보호를 위해 노력하지만, 기기 고장, 서버 오류 또는 사용자 과실로 인해 애플리케이션에 입력된 데이터(할 일 목록 또는 설정 포함)의 손실에 대해 책임을 지지 않습니다.
+## 5. Data and account deletion
 
-### 제3자 서비스
+Protect your account and device and keep separate copies of important records. Rooting or jailbreaking can affect security and reliability. Sync is not a backup: changes and deletions can propagate across devices.
 
-애플리케이션은 자체 이용약관을 가진 제3자 서비스를 이용합니다. 애플리케이션에서 사용하는 제3자 서비스 제공자의 이용약관 링크는 다음과 같습니다.
+Use the [account and data deletion page]({{ '/account-deletion/haydo/' | relative_url }}) or email us with your linked email address or UID. Deleting your HayDo account does not delete your Google account, Google Calendar copies or images saved separately on your device.
 
-* [Google Play Services](https://policies.google.com/terms)
-* [AdMob](https://developers.google.com/admob/terms)
-* [Google Analytics for Firebase](https://firebase.google.com/terms/analytics)
-* [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
+## 6. Rights and external services
 
-### 연결 및 요금
+You or the original rights holder retain rights to the content you enter. The app and its trademarks belong to us or the relevant rights holders. Unauthorized copying, modification, source code extraction, translation or creation of derivative works is prohibited except as permitted by law.
 
-Wi-Fi에 연결되지 않았거나 데이터 허용량을 소진하여 애플리케이션이 정상적으로 작동하지 않는 경우 서비스 제공자는 책임을 지지 않습니다. Wi-Fi 지역 외부에서 애플리케이션을 사용하는 경우 이동통신사와의 계약 조건이 여전히 적용됩니다. 따라서 애플리케이션 연결 중 데이터 사용에 대해 이동통신사로부터 요금이 청구되거나 기타 제3자 요금이 발생할 수 있습니다.
+Depending on the features used, the applicable terms and policies of [Google](https://policies.google.com/terms?hl=en), [Google Play](https://play.google.com/intl/en_us/about/play-terms/), [Firebase](https://firebase.google.com/terms) and [AdMob](https://developers.google.com/admob/terms) may apply. Your carrier may charge for data use.
 
-### 업데이트 및 종료
+## 7. Service changes, liability and governing law
 
-서비스 제공자는 언제든지 애플리케이션을 업데이트할 수 있습니다. 서비스 제공자는 귀하에게 관련성이 있거나 귀하의 기기에 설치된 특정 운영 체제 버전과 호환되도록 애플리케이션을 항상 업데이트한다고 보장하지 않습니다. 그러나 귀하는 애플리케이션 업데이트가 제공될 때 이를 수락하는 데 동의합니다. 서비스 제공자는 사전 통지 없이 언제든지 애플리케이션 제공을 중단하고 사용을 종료할 수 있습니다.
+Features, supported operating systems and fees may change, and services may be discontinued. We disclose charges before purchase and give notice of material changes or discontinuation as required by law. Keep the app up to date for security and compatibility.
 
-### 준거법 (Governing Law)
+We cannot guarantee uninterrupted service, compatibility with every device or protection against all data loss. Applicable law determines liability for losses arising from device failures, server outages or user error. Nothing here limits non-waivable liability or consumer rights.
 
-본 이용약관은 대한민국의 법률에 따라 규율되고 해석됩니다.
+The laws of the Republic of Korea govern these terms, subject to mandatory protections that apply to you. We post revisions on this page.
 
-### 이용약관 변경
+**Contact:** Ochotona Studio · [by.ochotona@gmail.com](mailto:by.ochotona@gmail.com)
 
-서비스 제공자는 이용약관을 주기적으로 업데이트할 수 있습니다. 따라서 변경 사항이 있는지 이 페이지를 정기적으로 검토하는 것이 좋습니다. 서비스 제공자는 새 이용약관을 이 페이지에 게시하여 변경 사항을 알릴 것입니다.
+</section>
 
-본 이용약관은 **2026년 2월 12일**부터 시행됩니다.
+<section id="ja" lang="ja" data-policy-title="HayDo 利用規約" markdown="1">
 
-### 문의하기
+**更新日：2026年12月23日** · [プライバシーポリシー]({{ '/privacy/haydo/' | relative_url }}?lang=ja)
 
-이용약관에 대해 질문이나 제안 사항이 있는 경우, 주저하지 말고 서비스 제공자(**by.ochotona@gmail.com**)에게 문의해 주시기 바랍니다.
+本規約は、Ochotona Studio（以下「当スタジオ」）が提供する HayDo（ヘイドゥ）に適用されます。ご利用前にお読みください。アプリを利用すると、本規約に同意したものとみなされます。
+
+## 1. 基本機能とアカウント
+
+ログインせずに予定、TO-DO、D-Day を端末に保存し、管理できます。予定には終日・複数日、繰り返しと特定の回だけの変更、期限、複数の通知を設定できます。D-Day は毎年の繰り返し、事前通知、TO-DO との連携に対応しています。
+
+Google アカウントの連携は無料です。**ログインするだけでは、端末の記録はアカウントに統合されず、他の端末にも同期されません。** 端末の記録を取り込むと、選択したアカウントにまだない予定・カテゴリー・TO-DO だけがコピーされます。元の記録は端末に残り、同期が有効な場合はコピーがサーバーに送信されます。取り込む前にアカウントをご確認ください。
+
+## 2. 購入とサブスクリプション
+
+- **広告の削除**は、アプリ内のバナー広告を非表示にする買い切りの機能です。端末間の同期や Google カレンダーへの書き出しは含まれません。
+- **HayDo 同期**は、広告の削除、端末間の同期、Android での Google カレンダーへの書き出しを含む月額制のサービスです。同期の利用権は連携したアカウントに紐づきます。特典の内容や期間は各プロモーションの案内に従います。
+
+価格、請求周期、更新条件は購入時に Google Play でご確認ください。決済は Google Play が行い、当スタジオはカード番号を直接受け取りません。購入を復元する際は、購入に使用した Google Play アカウントと定期購入に紐づく HayDo アカウントをご確認ください。
+
+自動更新の定期購入は解約するまで更新されます。[Google Play の定期購入](https://play.google.com/store/account/subscriptions)で解約すると、通常は支払い済みの期間が終了するまでご利用いただけます。**ログアウト、アプリの削除、アカウント削除のリクエストだけでは解約されません。** 同期の利用権が切れると同期と書き出しは停止しますが、既存の記録は自動的には削除されません。払い戻しには適用法令と [Google Play の払い戻しポリシー](https://support.google.com/googleplay/answer/2479637?hl=ja)が適用されます。
+
+## 3. 2つのカレンダー機能
+
+**端末のカレンダーの読み取り**は無料です。Android で読み取りを許可すると、選択したカレンダーの予定をアプリ、ウィジェット、ロック画面に表示できます。この権限で端末の予定を作成・変更・削除することはありません。
+
+**Google カレンダーへの書き出し**には、Google アカウントの連携、有効な同期の利用権、Google での個別の承認が必要です。同期済みの予定を Google カレンダー内の「HayDo」専用カレンダーにコピーします。初期設定では未完了の通常の予定と繰り返しの予定が対象で、完了済みの予定と D-Day も選択できます。
+
+- **変更・削除は HayDo で行ってください。** Google カレンダーでコピーを変更しても元の記録には反映されず、変更・削除したコピーは次の同期で元に戻ることがあります。
+- 書き出す項目の設定は接続した全端末に適用されます。項目をオフにすると、次の同期に成功した時点で、該当する Google 側のコピーだけが削除されます。
+- 「この端末の接続を解除」では、その端末からの更新だけが止まります。他の接続済み端末からは引き続き更新できます。既存のコピーも消すには、全端末の接続を解除してから Google カレンダーで削除してください。
+
+## 4. 通知、ウィジェット、ロック画面
+
+機能により通知や正確なアラームなどの許可が必要です。Android ではアプリを閉じた後も同期、通知の予約、ウィジェットや壁紙の更新を試みます。権限、通信状況、省電力設定、端末やランチャーの制限により遅延や未実行が生じることがあります。重要な予定は別途ご確認ください。
+
+通知、ウィジェット、ロック画面では予定や D-Day のタイトルなどが他の人に見えることがあります。ロック画面の壁紙は画像に置き換わり、解除しても以前の壁紙は自動では復元されません。別途保存した画像はご自身で管理してください。
+
+## 5. データの管理とアカウント削除
+
+アカウントと端末を安全に管理し、重要な記録は別途保管してください。端末のルート化や脱獄は安全性や動作に影響することがあります。同期はバックアップではなく、変更や削除は他の端末にも反映されることがあります。
+
+[アカウントとデータの削除窓口]({{ '/account-deletion/haydo/' | relative_url }})または下記メール宛に、連携したメールアドレスまたは UID を添えてご依頼ください。HayDo アカウントを削除しても、Google アカウント、Google カレンダーのコピー、端末に別途保存した画像は削除されません。
+
+## 6. 権利と外部サービス
+
+入力内容の権利は利用者または元の権利者に帰属します。アプリや商標等は当スタジオまたは各権利者に帰属します。法令で認められる場合を除き、無断での複製、改変、ソースコードの抽出、翻訳、二次的著作物の作成を禁止します。
+
+使用する機能に応じて、[Google](https://policies.google.com/terms?hl=ja)、[Google Play](https://play.google.com/intl/ja_jp/about/play-terms/)、[Firebase](https://firebase.google.com/terms)、[AdMob](https://developers.google.com/admob/terms) の規約やポリシーが適用される場合があります。通信料はご契約の料金プランによります。
+
+## 7. サービスの変更、責任、準拠法
+
+機能、対応 OS、料金の変更やサービスの終了を行うことがあります。料金は購入前に明示し、重要な変更や終了については法令に従ってお知らせします。安全性と互換性のためアプリを最新の状態に保ってください。
+
+中断のない提供、すべての端末での動作、データが失われないことを保証するものではありません。端末の故障、サーバー障害、操作ミス等による損害については適用法令に従います。法令上免除できない責任や消費者の権利を制限するものではありません。
+
+本規約の準拠法は大韓民国法とします。ただし、利用者に適用される強行規定を排除しません。改定内容はこのページに掲載します。
+
+**お問い合わせ：** Ochotona Studio · [by.ochotona@gmail.com](mailto:by.ochotona@gmail.com)
+
+</section>
